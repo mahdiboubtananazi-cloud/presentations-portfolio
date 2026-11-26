@@ -1,5 +1,4 @@
 import { setRequestLocale } from "next-intl/server";
-import { Navbar, Footer } from "@/layouts";
 import {
   Hero,
   Features,
@@ -20,9 +19,8 @@ export default async function Home({
   setRequestLocale(locale);
 
   return (
-    <main className="bg-black text-white min-h-screen">
+    <main>
       <NoiseBackground />
-      <Navbar />
       <Hero />
       <Features />
       <Work />
@@ -30,7 +28,6 @@ export default async function Home({
       <Testimonials />
       <Pricing />
       <Contact />
-      <Footer />
     </main>
   );
 }

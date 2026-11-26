@@ -7,6 +7,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ThemeProvider, QueryProvider } from "@/providers";
 import { FloatingCursor } from "@/components";
+import { Navbar, Footer } from "@/layouts";
 import { routing, getDirection, openGraphLocales } from "@/i18n";
 import { SITE_URL } from "@/lib";
 
@@ -102,7 +103,16 @@ export default async function LocaleLayout({
             defaultTheme="dark"
             enableSystem={false}
           >
-            <QueryProvider>{children}</QueryProvider>
+            <QueryProvider>
+              {/* The shell. Navbar and Footer live here so every route (and any
+                  future sub-page) gets them. These are the classes <main> used
+                  to carry, so the page looks exactly the same. */}
+              <div className="bg-black text-white min-h-screen">
+                <Navbar />
+                {children}
+                <Footer />
+              </div>
+            </QueryProvider>
           </ThemeProvider>
           <FloatingCursor />
         </NextIntlClientProvider>

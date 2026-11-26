@@ -1,14 +1,16 @@
 import type { ApiResponse, ContactPayload } from "@/types";
 import { apiRequest, isApiConfigured } from "./client";
 
-const SIMULATED_LATENCY_MS = 600;
-
 export const contactApi = {
   async send(payload: ContactPayload): Promise<ApiResponse> {
     if (!isApiConfigured) {
-      // No back-end configured: accept the message locally so the form flow can be tried out.
-      await new Promise((resolve) => setTimeout(resolve, SIMULATED_LATENCY_MS));
-      return { success: true };
+      // No back-end is configured, so the message has nowhere to go. Report the
+      // failure: a false success would silently lose every request.
+      return {
+        success: false,
+        error:
+          "NEXT_PUBLIC_API_BASE_URL is not set, so the message was not sent.",
+      };
     }
 
     return apiRequest("/contact", {

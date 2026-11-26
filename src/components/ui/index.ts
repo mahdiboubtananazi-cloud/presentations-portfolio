@@ -1,4 +1,5 @@
-export { Button, type ButtonProps } from "./button";
+export { Button, buttonVariants, type ButtonProps } from "./button";
+export { ButtonLink, type ButtonLinkProps } from "./button-link";
 export { SectionHeader } from "./section-header";
 export { Badge } from "./badge";
 export { Card } from "./card";

@@ -97,7 +97,7 @@ cp .env.example .env.local
 | Variable                   | Default                 | Purpose |
 | -------------------------- | ----------------------- | ------- |
 | `NEXT_PUBLIC_SITE_URL`     | `http://localhost:3030` | The public address of your site, without a trailing slash. It sets the canonical link, the language links and the social preview cards. |
-| `NEXT_PUBLIC_API_BASE_URL` | empty                   | Base URL of the API that receives the contact form (`POST /contact` with `{ name, email, message }`). Leave it empty to run without a back-end: the form then accepts the message locally and shows its success state. |
+| `NEXT_PUBLIC_API_BASE_URL` | empty                   | Base URL of the API that receives the contact form (`POST /contact` with `{ name, email, message }`). Leave it empty to run without a back-end: the form then reports that the message could not be sent. It never shows a success that did not happen. |
 
 These values are built into the site, so change them, then build again. With Docker, pass them to the build:
 
