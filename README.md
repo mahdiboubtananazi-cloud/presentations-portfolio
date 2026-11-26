@@ -56,10 +56,33 @@ Another program is using port 3030. Stop it, or run on another port:
 | `yarn dev`       | Start the dev server on http://localhost:3030   |
 | `yarn build`     | Production build                                |
 | `yarn start`     | Serve the production build on port 3030         |
-| `yarn lint`      | Run ESLint through `next lint`                  |
+| `yarn lint`      | Run ESLint over the whole repo (`eslint .`)     |
 | `yarn typecheck` | Run `tsc --noEmit`                              |
 
 Every dependency is pinned to an exact version and `yarn.lock` is included.
+
+### Health checks
+
+Run these three before every commit. They are the same commands CI runs.
+
+```sh
+yarn typecheck   # tsc --noEmit, no files written
+yarn lint        # eslint ., fails on errors (warnings are reported only)
+yarn build       # next build, writes .next/ (ignored by git)
+```
+
+Notes:
+
+- `yarn lint` uses the ESLint CLI directly. `next lint` is deprecated and is
+  removed in Next.js 16, so the script no longer calls it.
+- `next build` also runs ESLint and the type check. A build failure after a
+  clean `yarn lint` usually means a rule that only applies to the build.
+- `.nvmrc` pins Node 24 (the same version as the Docker image). `package.json`
+  accepts Node 22 and later.
+- If Yarn is not on your PATH yet, run `corepack enable` once (as above), or
+  call the installed binaries directly:
+  `node_modules\.bin\tsc --noEmit`, `node_modules\.bin\eslint .`,
+  `node_modules\.bin\next build`.
 
 ---
 
