@@ -1,13 +1,18 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import { useTranslations } from "next-intl";
-import { SectionHeader, Button } from "@/components/ui";
-import { projectItems } from "./constants";
-import { ProjectCard } from "./components";
+import { useLocale, useTranslations } from "next-intl";
+import { SectionHeader, ButtonLink } from "@/components/ui";
+import {
+  presentations,
+  localized,
+  formatPrice,
+} from "@/content/presentations";
+import { PresentationCard } from "./components";
 
-export function Work() {
+export function Presentations() {
   const t = useTranslations("work");
+  const locale = useLocale();
 
   return (
     <section id="work" className="py-24 relative overflow-hidden">
@@ -17,24 +22,28 @@ export function Work() {
           title={t("title")}
           subtitle={t("subtitle")}
           action={
-            <Button
+            <ButtonLink
+              href="/#contact"
               variant="secondary"
               className="border-2 border-white/20 hover:border-white hover:bg-white/5 group"
             >
-              {t("viewAll")}
+              {t("requestCatalog")}
               <ArrowRight className="ms-2 h-4 w-4 rtl:-scale-x-100 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform duration-300" />
-            </Button>
+            </ButtonLink>
           }
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {projectItems.map((project) => (
-            <ProjectCard
-              key={project.key}
-              title={t(`projects.${project.key}.title`)}
-              subtitle={t(`projects.${project.key}.subtitle`)}
-              image={project.image}
-              year={project.year}
+          {presentations.map((presentation) => (
+            <PresentationCard
+              key={presentation.id}
+              title={localized(presentation.title, locale)}
+              category={localized(presentation.category, locale)}
+              price={formatPrice(presentation.price)}
+              slideCount={presentation.slideCount}
+              image={presentation.coverImage}
+              isDemo={presentation.isDemo}
+              href={`/presentations/${presentation.slug}`}
             />
           ))}
         </div>

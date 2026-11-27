@@ -23,7 +23,7 @@
   },
   "navigation": {
     "features": "Features",
-    "work": "Work",
+    "work": "Presentations",
     "process": "Process",
     "pricing": "Pricing",
     "contact": "Contact",
@@ -67,17 +67,27 @@
     }
   },
   "work": {
-    "label": "Selected Work",
+    "label": "Selected Presentations",
     "title": "Our Latest",
-    "subtitle": "Projects",
-    "viewAll": "View All Work",
-    "viewProject": "View Project",
-    "projects": {
-      "brutalist": { "title": "BRUTALIST", "subtitle": "Digital Platform" },
-      "monochrome": { "title": "MONOCHROME", "subtitle": "Brand Identity" },
-      "minimal": { "title": "MINIMAL", "subtitle": "Web Experience" },
-      "contrast": { "title": "CONTRAST", "subtitle": "Mobile Application" }
-    }
+    "subtitle": "Presentations",
+    "requestCatalog": "Request Full Catalog",
+    "viewPresentation": "View Presentation",
+    "demo": "Demo",
+    "demoPrice": "Demo price",
+    "slides": "{count} slides"
+  },
+  "presentationDetail": {
+    "label": "Presentation",
+    "back": "Back to presentations",
+    "slides": "{count} slides",
+    "slidesLabel": "Slides",
+    "categoryLabel": "Category",
+    "priceLabel": "Demo price",
+    "demo": "Demo",
+    "request": "Request this presentation",
+    "demoNote": "This is a demo product. Purchase and download are not available yet.",
+    "previewTitle": "Preview slides",
+    "slideAlt": "Slide {number}"
   },
   "process": {
     "label": "How We Work",

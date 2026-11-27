@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0b0b0b"/>
+    <text x="110" y="112" fill="#8c8c8c" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6">EDUCATION</text>
+  <text x="1490" y="112" text-anchor="end" fill="#8c8c8c" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4">01 / 03</text>
+  <line x1="110" y1="152" x2="1490" y2="152" stroke="#2b2b2b" stroke-width="1"/>
+  <rect x="1180" y="300" width="310" height="310" fill="none" stroke="#2b2b2b" stroke-width="1"/>
+  <rect x="1250" y="370" width="170" height="170" fill="#141414"/>
+  <text x="110" y="330" fill="#8c8c8c" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="5">01 — THE LESSON</text>
+  <text x="110" y="470" fill="#f2f2f2" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="bold" letter-spacing="-3">Teach with</text>
+  <text x="110" y="570" fill="#f2f2f2" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="bold" letter-spacing="-3">clarity.</text>
+  <rect x="110" y="650" width="520" height="8" fill="#3a3a3a"/>
+  <rect x="110" y="674" width="440" height="8" fill="#3a3a3a"/>
+  <rect x="110" y="698" width="300" height="8" fill="#3a3a3a"/>
+  <text x="110" y="830" fill="#5c5c5c" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="5">MONO — EDUCATION</text>
+</svg>

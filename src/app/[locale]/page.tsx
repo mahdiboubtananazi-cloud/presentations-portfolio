@@ -2,7 +2,7 @@ import { setRequestLocale } from "next-intl/server";
 import {
   Hero,
   Features,
-  Work,
+  Presentations,
   Process,
   Testimonials,
   Pricing,
@@ -23,7 +23,7 @@ export default async function Home({
       <NoiseBackground />
       <Hero />
       <Features />
-      <Work />
+      <Presentations />
       <Process />
       <Testimonials />
       <Pricing />

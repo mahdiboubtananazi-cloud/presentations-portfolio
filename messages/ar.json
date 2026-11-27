@@ -23,7 +23,7 @@
   },
   "navigation": {
     "features": "المميزات",
-    "work": "الأعمال",
+    "work": "العروض التقديمية",
     "process": "المنهجية",
     "pricing": "الأسعار",
     "contact": "تواصل معنا",
@@ -67,17 +67,27 @@
     }
   },
   "work": {
-    "label": "أعمال مختارة",
+    "label": "عروض مختارة",
     "title": "أحدث",
-    "subtitle": "مشاريعنا",
-    "viewAll": "عرض جميع الأعمال",
-    "viewProject": "عرض المشروع",
-    "projects": {
-      "brutalist": { "title": "بروتالي", "subtitle": "منصة رقمية" },
-      "monochrome": { "title": "أحادي اللون", "subtitle": "هوية العلامة" },
-      "minimal": { "title": "بسيط", "subtitle": "تجربة ويب" },
-      "contrast": { "title": "تباين", "subtitle": "تطبيق جوال" }
-    }
+    "subtitle": "العروض التقديمية",
+    "requestCatalog": "اطلب الكتالوج الكامل",
+    "viewPresentation": "عرض التفاصيل",
+    "demo": "تجريبي",
+    "demoPrice": "سعر تجريبي",
+    "slides": "{count} شريحة"
+  },
+  "presentationDetail": {
+    "label": "عرض تقديمي",
+    "back": "العودة إلى العروض",
+    "slides": "{count} شريحة",
+    "slidesLabel": "الشرائح",
+    "categoryLabel": "التصنيف",
+    "priceLabel": "سعر تجريبي",
+    "demo": "تجريبي",
+    "request": "اطلب هذا العرض",
+    "demoNote": "هذا منتج تجريبي. الشراء والتنزيل غير متاحين حالياً.",
+    "previewTitle": "لمحة من الشرائح",
+    "slideAlt": "شريحة {number}"
   },
   "process": {
     "label": "كيف نعمل",
