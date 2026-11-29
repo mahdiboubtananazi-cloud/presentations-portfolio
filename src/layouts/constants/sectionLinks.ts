@@ -7,3 +7,7 @@ export const sectionLinks = [
   { href: "/#process", key: "process" },
   { href: "/#pricing", key: "pricing" },
 ] as const;
+
+// Kept separate so the desktop nav can render it as the primary button while
+// the footer renders it as a regular link.
+export const contactLink = { href: "/#contact", key: "contact" } as const;

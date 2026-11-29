@@ -1,18 +1,12 @@
 {
   "metadata": {
-    "title": "Mono - MINIMAL BRUTALIST DESIGN",
+    "title": "Mono — Ready-Made & Custom Presentations",
     "siteName": "Mono",
-    "description": "We create minimalist digital experiences that make an impact. Raw, unfiltered, and straight to the point.",
-    "ogImageAlt": "Mono Website Preview"
+    "description": "Explore ready-to-use PowerPoint presentations or request a custom deck designed for your brand, pitch, or classroom.",
+    "ogImageAlt": "Mono presentation store preview"
   },
   "common": {
-    "brand": "MONO",
-    "social": {
-      "instagram": "Instagram",
-      "twitter": "Twitter",
-      "linkedin": "LinkedIn",
-      "github": "GitHub"
-    }
+    "brand": "MONO"
   },
   "localeSwitcher": {
     "switchTo": "Switch language to {language}",
@@ -24,53 +18,53 @@
   "navigation": {
     "features": "Features",
     "work": "Presentations",
-    "process": "Process",
-    "pricing": "Pricing",
+    "process": "Custom Design Process",
+    "pricing": "Custom Services",
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
   "hero": {
-    "badge": "Digital Design Studio",
+    "badge": "Presentation Store & Design Studio",
     "headline": {
-      "line1": "MINIMAL",
-      "line2": "BRUTALIST",
-      "line3": "DESIGN"
+      "line1": "READY",
+      "line2": "MADE",
+      "line3": "DECKS"
     },
-    "description": "We create minimalist digital experiences that make an impact. Raw, unfiltered, and straight to the point.",
-    "primaryCta": "View Our Work",
-    "secondaryCta": "About Us",
+    "description": "Explore ready-to-use PowerPoint presentations, or request a custom deck designed around your story, brand, and audience.",
+    "primaryCta": "Explore Presentations",
+    "secondaryCta": "Request Custom Design",
     "scroll": "Scroll",
     "discover": "Discover"
   },
   "features": {
-    "label": "Our Approach",
-    "title": "Minimalist Design",
-    "subtitle": "Maximum Impact",
+    "label": "What You Get",
+    "title": "Presentation Design",
+    "subtitle": "Built for Real Use",
     "items": {
-      "minimalist": {
-        "title": "Minimalist Design",
-        "description": "Clean, uncluttered interfaces that focus on content and functionality without unnecessary elements."
+      "professional": {
+        "title": "Professional Design",
+        "description": "Polished layouts, clear hierarchy, and consistent typography for a presentation that looks considered."
       },
-      "brutalist": {
-        "title": "Brutalist Approach",
-        "description": "Raw, honest design that embraces the digital medium without trying to mimic physical materials."
+      "editable": {
+        "title": "Editable PowerPoint Files",
+        "description": "Presentations are designed to be opened and edited in PowerPoint so you can adapt the content to your needs."
       },
-      "responsive": {
-        "title": "Responsive Layout",
-        "description": "Perfectly adapted experiences across all devices, from desktop to mobile, without compromise."
+      "ready": {
+        "title": "Ready-to-Use Presentations",
+        "description": "Choose a finished deck and adapt it to your next meeting, pitch, or lesson without starting from scratch."
       },
-      "performance": {
-        "title": "Performance Focus",
-        "description": "Lightning-fast loading times and smooth interactions for optimal user experience."
+      "custom": {
+        "title": "Custom Presentation Design",
+        "description": "Need something specific? We design presentations around your content, audience, and goals."
       }
     }
   },
   "work": {
-    "label": "Selected Presentations",
-    "title": "Our Latest",
-    "subtitle": "Presentations",
-    "requestCatalog": "Request Full Catalog",
+    "label": "Presentation Collection",
+    "title": "Ready-Made",
+    "subtitle": "PowerPoint Decks",
+    "requestCatalog": "Ask About a Presentation",
     "viewPresentation": "View Presentation",
     "demo": "Demo",
     "demoPrice": "Demo price",
@@ -91,125 +85,92 @@
   },
   "process": {
     "label": "How We Work",
-    "title": "Our Process",
-    "subtitle": "Step by Step",
+    "title": "Custom Design",
+    "subtitle": "Process",
     "steps": {
       "discovery": {
         "title": "Discovery",
-        "description": "We analyze your needs, goals, and target audience to establish a solid foundation for the project."
+        "description": "We start with your content, audience, and goals to understand what the presentation needs to achieve."
       },
       "strategy": {
         "title": "Strategy",
-        "description": "We develop a comprehensive plan that aligns with your business objectives and user expectations."
+        "description": "We shape the narrative and slide structure so your message is clear before any visual work begins."
       },
       "design": {
         "title": "Design",
-        "description": "We create minimalist, brutalist designs that focus on functionality and user experience."
+        "description": "We design the slides in the MONO visual language, with typography, layout, and imagery tailored to your topic."
       },
-      "development": {
-        "title": "Development",
-        "description": "We build your digital product using modern technologies and best practices for optimal performance."
-      },
-      "launch": {
-        "title": "Launch",
-        "description": "We deploy your project and ensure everything works flawlessly across all platforms and devices."
+      "delivery": {
+        "title": "Delivery",
+        "description": "You receive the finished, editable PowerPoint files, ready for your team to use and update."
       }
     }
   },
   "testimonials": {
-    "label": "Testimonials",
-    "title": "What Our Clients",
-    "subtitle": "Say About Us",
-    "previous": "Previous testimonial",
-    "next": "Next testimonial",
-    "position": "{current} / {total}",
-    "items": {
-      "sarah": {
-        "quote": "The minimalist approach perfectly captured our brand essence. Their attention to detail and focus on typography made our digital presence stand out.",
-        "author": "Sarah Johnson",
-        "role": "Creative Director, Studio Black"
-      },
-      "michael": {
-        "quote": "Working with this team was refreshing. They stripped away all the unnecessary elements and delivered a product that was both beautiful and functional.",
-        "author": "Michael Chen",
-        "role": "Founder, Monochrome"
-      },
-      "emily": {
-        "quote": "Their brutalist design philosophy challenged our conventional thinking and resulted in a website that truly captures attention and drives engagement.",
-        "author": "Emily Rodriguez",
-        "role": "Marketing Lead, Contrast Inc."
-      }
+    "label": "Custom Work",
+    "title": "Need a Deck",
+    "subtitle": "Built Around You",
+    "cta": {
+      "title": "Custom presentations, designed around your story.",
+      "description": "Pitches, business reviews, and classrooms all need a clear narrative. Tell us what you are presenting and we will design a deck that fits.",
+      "button": "Request Custom Design"
     }
   },
   "pricing": {
-    "label": "Pricing",
-    "title": "Simple Pricing",
-    "subtitle": "No Hidden Fees",
-    "annual": "Annual",
-    "save": "(Save 20%)",
-    "monthly": "Monthly",
-    "popular": "Popular",
-    "perYear": "/year",
-    "perMonth": "/month",
+    "label": "Custom Services",
+    "title": "Presentation Design",
+    "subtitle": "Tailored to Your Needs",
     "plans": {
-      "basic": {
-        "name": "Basic",
-        "description": "For small projects and individuals",
+      "business": {
+        "name": "Business Presentations",
+        "description": "Clear, professional decks for meetings, reports, and internal updates.",
         "features": [
-          "Minimalist design",
-          "Responsive layout",
-          "Basic animations",
-          "1 revision round",
-          "14-day delivery"
+          "Audience-focused structure",
+          "Consistent slide layouts",
+          "Editable PowerPoint files"
         ],
-        "cta": "Get Started"
+        "cta": "Request a Quote"
       },
-      "standard": {
-        "name": "Standard",
-        "description": "For growing businesses and brands",
+      "pitch": {
+        "name": "Pitch Decks",
+        "description": "Persuasive presentations for investors, partners, and new business conversations.",
         "features": [
-          "Everything in Basic",
-          "Custom brutalist design",
-          "Advanced animations",
-          "3 revision rounds",
-          "Content strategy",
-          "7-day delivery"
+          "Narrative and slide flow",
+          "Data and visual storytelling",
+          "Editable PowerPoint files"
         ],
-        "cta": "Get Started"
+        "cta": "Request a Quote"
       },
-      "premium": {
-        "name": "Premium",
-        "description": "For established companies and enterprises",
+      "educational": {
+        "name": "Educational Presentations",
+        "description": "Engaging decks for classrooms, workshops, and training sessions.",
         "features": [
-          "Everything in Standard",
-          "Comprehensive design system",
-          "Custom functionality",
-          "Unlimited revisions",
-          "SEO optimization",
-          "Priority support",
-          "5-day delivery"
+          "Lesson-friendly structure",
+          "Clear visual hierarchy",
+          "Editable PowerPoint files"
         ],
-        "cta": "Contact Us"
+        "cta": "Request a Quote"
       }
     }
   },
   "contact": {
     "label": "Contact",
-    "title": "Let's Work",
-    "subtitle": "Together",
+    "title": "Let's Talk",
+    "subtitle": "About Your Presentation",
     "form": {
       "fields": {
         "name": { "label": "Name", "placeholder": "Your name" },
         "email": { "label": "Email", "placeholder": "your.email@example.com" },
         "message": {
           "label": "Message",
-          "placeholder": "Tell us about your project..."
+          "placeholder": "Tell us whether you need a ready-made deck, a custom design, or have a general question..."
         }
       },
       "submit": "Send Message",
       "sending": "Sending...",
-      "success": "Thank you. Your message has been sent.",
+      "success": "Thank you for reaching out.",
       "error": "Something went wrong. Please try again.",
+      "note": "This form is not connected to a delivery service yet; messages are not stored.",
       "validation": {
         "nameRequired": "Please enter your name.",
         "emailRequired": "Please enter your email address.",
@@ -218,21 +179,22 @@
       }
     },
     "info": {
-      "title": "Contact Information",
-      "email": "Email",
-      "phone": "Phone",
-      "address": "Address",
-      "street": "123 Minimalist Street",
-      "city": "New York, NY 10001",
-      "country": "United States",
-      "social": "Social"
+      "title": "What Can We Help With?",
+      "general": {
+        "label": "General Inquiries",
+        "description": "Questions about MONO, the presentation store, or how to get in touch."
+      },
+      "custom": {
+        "label": "Custom Design Requests",
+        "description": "Tell us about your topic, audience, and deadline so we can scope a custom deck."
+      },
+      "ready": {
+        "label": "Ready-Made Questions",
+        "description": "Ask about a specific presentation, its slides, or whether it fits your needs."
+      }
     }
   },
   "footer": {
-    "copyright": "© {year} MONO. All rights reserved.",
-    "legal": {
-      "privacy": "Privacy Policy",
-      "terms": "Terms of Service"
-    }
+    "copyright": "© {year} MONO. All rights reserved."
   }
 }

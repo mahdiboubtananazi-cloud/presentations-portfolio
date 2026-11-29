@@ -1,1 +1,1 @@
-export { sectionLinks } from "./sectionLinks";
+export { sectionLinks, contactLink } from "./sectionLinks";

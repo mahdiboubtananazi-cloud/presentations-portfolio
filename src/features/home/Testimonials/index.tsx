@@ -1,20 +1,11 @@
 "use client";
 
-import { Quote } from "lucide-react";
+import { ArrowRight, Quote } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { SectionHeader, Card } from "@/components/ui";
-import { testimonialItems } from "./constants";
-import { useTestimonials } from "./hooks";
-import {
-  TestimonialQuote,
-  TestimonialPagination,
-  TestimonialControls,
-} from "./components";
+import { SectionHeader, Card, ButtonLink } from "@/components/ui";
 
 export function Testimonials() {
   const t = useTranslations("testimonials");
-  const { activeIndex, next, prev } = useTestimonials(testimonialItems.length);
-  const activeKey = testimonialItems[activeIndex].key;
 
   return (
     <section className="py-24 relative overflow-hidden">
@@ -32,20 +23,21 @@ export function Testimonials() {
             </div>
 
             <div className="relative z-10">
-              <TestimonialQuote
-                quote={t(`items.${activeKey}.quote`)}
-                author={t(`items.${activeKey}.author`)}
-                role={t(`items.${activeKey}.role`)}
-                activeIndex={activeIndex}
-              />
+              <h3 className="text-2xl md:text-3xl font-light mb-6 leading-relaxed text-white max-w-2xl">
+                {t("cta.title")}
+              </h3>
+              <p className="text-white/70 mb-8 max-w-2xl leading-relaxed">
+                {t("cta.description")}
+              </p>
+              <ButtonLink
+                href="/#contact"
+                variant="primary"
+                className="px-8 py-3"
+              >
+                {t("cta.button")}
+                <ArrowRight className="ms-2 h-4 w-4 rtl:-scale-x-100" />
+              </ButtonLink>
             </div>
-
-            <TestimonialPagination
-              current={activeIndex}
-              total={testimonialItems.length}
-            />
-
-            <TestimonialControls onPrev={prev} onNext={next} />
           </Card>
         </div>
       </div>

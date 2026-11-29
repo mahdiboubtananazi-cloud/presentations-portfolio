@@ -13,7 +13,7 @@ export function MobileMenuButton({ isOpen, onClick }: MobileMenuButtonProps) {
 
   return (
     <button
-      className="md:hidden text-white"
+      className="lg:hidden text-white"
       onClick={onClick}
       aria-expanded={isOpen}
       aria-label={isOpen ? t("closeMenu") : t("openMenu")}

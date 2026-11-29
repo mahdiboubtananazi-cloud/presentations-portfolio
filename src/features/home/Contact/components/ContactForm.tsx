@@ -49,6 +49,7 @@ export function ContactForm() {
         </span>
         <span className="absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
       </Button>
+      <p className="text-xs leading-relaxed text-white/50">{t("note")}</p>
       {isSuccess && (
         <p role="status" className="text-white/80">
           {t("success")}

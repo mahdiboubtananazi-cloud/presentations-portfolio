@@ -1,14 +1,12 @@
 "use client";
 
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, PenTool, Presentation } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Card } from "@/components/ui";
-import { contactDetails, contactSocials } from "../constants";
 import { ContactItem } from "./ContactItem";
 
 export function ContactInfo() {
   const t = useTranslations("contact.info");
-  const tSocial = useTranslations("common.social");
 
   return (
     <Card className="h-full">
@@ -16,59 +14,24 @@ export function ContactInfo() {
       <div className="space-y-8">
         <ContactItem
           icon={<Mail className="w-5 h-5 text-white" />}
-          label={t("email")}
+          label={t("general.label")}
         >
-          <a
-            href={`mailto:${contactDetails.email}`}
-            className="text-white hover:text-white/70 transition-colors"
-          >
-            {contactDetails.email}
-          </a>
+          <p className="text-white/80">{t("general.description")}</p>
         </ContactItem>
 
         <ContactItem
-          icon={<Phone className="w-5 h-5 text-white" />}
-          label={t("phone")}
+          icon={<PenTool className="w-5 h-5 text-white" />}
+          label={t("custom.label")}
         >
-          <a
-            href={`tel:${contactDetails.phone.replace(/\s/g, "")}`}
-            dir="ltr"
-            className="text-white hover:text-white/70 transition-colors"
-          >
-            {contactDetails.phone}
-          </a>
+          <p className="text-white/80">{t("custom.description")}</p>
         </ContactItem>
 
         <ContactItem
-          icon={<MapPin className="w-5 h-5 text-white" />}
-          label={t("address")}
+          icon={<Presentation className="w-5 h-5 text-white" />}
+          label={t("ready.label")}
         >
-          <address className="not-italic text-white/80">
-            {t("street")}
-            <br />
-            {t("city")}
-            <br />
-            {t("country")}
-          </address>
+          <p className="text-white/80">{t("ready.description")}</p>
         </ContactItem>
-
-        <div>
-          <div className="text-sm uppercase tracking-widest text-white/70 mb-3">
-            {t("social")}
-          </div>
-          <div className="flex gap-4">
-            {contactSocials.map(({ key, href, icon: Icon }) => (
-              <a
-                key={key}
-                href={href}
-                className="bg-white/10 p-2 rounded-sm hover:bg-white/20 transition-colors group"
-                aria-label={tSocial(key)}
-              >
-                <Icon className="w-5 h-5 text-white/70 group-hover:text-white transition-colors" />
-              </a>
-            ))}
-          </div>
-        </div>
       </div>
     </Card>
   );

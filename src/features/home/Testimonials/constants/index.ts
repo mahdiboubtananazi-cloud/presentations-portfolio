@@ -1,1 +1,0 @@
-export { testimonialItems } from "./testimonialItems";

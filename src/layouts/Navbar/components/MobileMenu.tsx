@@ -3,9 +3,9 @@
 import { Link } from "@/i18n/navigation";
 import { motion } from "motion/react";
 import { useTranslations } from "next-intl";
-import { Button } from "@/components/ui";
+import { ButtonLink } from "@/components/ui";
 import { LocaleSwitcher } from "@/components";
-import { sectionLinks } from "../../constants";
+import { sectionLinks, contactLink } from "../../constants";
 import { mobileMenuAnimation } from "../constants";
 
 interface MobileMenuProps {
@@ -23,7 +23,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
       initial={mobileMenuAnimation.initial}
       animate={mobileMenuAnimation.animate}
       exit={mobileMenuAnimation.exit}
-      className="md:hidden bg-black"
+      className="lg:hidden bg-black"
     >
       <div className="container mx-auto px-4 py-8">
         <nav className="flex flex-col space-y-6">
@@ -38,9 +38,14 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             </Link>
           ))}
           <LocaleSwitcher className="self-start px-0" />
-          <Button variant="outline" className="px-5 w-full mt-4 transition-colors">
-            {t("contact")}
-          </Button>
+          <ButtonLink
+            href={contactLink.href}
+            variant="outline"
+            className="px-5 w-full mt-4 transition-colors"
+            onClick={onClose}
+          >
+            {t(contactLink.key)}
+          </ButtonLink>
         </nav>
       </div>
     </motion.div>

@@ -3,12 +3,10 @@
 import { useTranslations } from "next-intl";
 import { SectionHeader } from "@/components/ui";
 import { pricingPlans } from "./constants";
-import { usePricingToggle } from "./hooks";
-import { PricingToggle, PricingCard } from "./components";
+import { PricingCard } from "./components";
 
 export function Pricing() {
   const t = useTranslations("pricing");
-  const { annual, setAnnual } = usePricingToggle();
 
   return (
     <section
@@ -22,11 +20,9 @@ export function Pricing() {
           subtitle={t("subtitle")}
         />
 
-        <PricingToggle annual={annual} onToggle={setAnnual} />
-
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {pricingPlans.map((plan) => (
-            <PricingCard key={plan.key} plan={plan} annual={annual} />
+            <PricingCard key={plan.key} plan={plan} />
           ))}
         </div>
       </div>
