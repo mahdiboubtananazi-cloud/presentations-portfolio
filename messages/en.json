@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "title": "Mono — Ready-Made & Custom Presentations",
+    "title": "Mono — University Presentation Store",
     "siteName": "Mono",
-    "description": "Explore ready-to-use PowerPoint presentations or request a custom deck designed for your brand, pitch, or classroom.",
-    "ogImageAlt": "Mono presentation store preview"
+    "description": "Ready-made PowerPoint presentations for graduation theses, research, and internship reports, plus custom design for university students.",
+    "ogImageAlt": "Mono university presentation store preview"
   },
   "common": {
     "brand": "MONO"
@@ -25,45 +25,45 @@
     "closeMenu": "Close menu"
   },
   "hero": {
-    "badge": "Presentation Store & Design Studio",
+    "badge": "Presentations for University Students",
     "headline": {
       "line1": "READY",
-      "line2": "MADE",
-      "line3": "DECKS"
+      "line2": "FOR",
+      "line3": "DEFENSE"
     },
-    "description": "Explore ready-to-use PowerPoint presentations, or request a custom deck designed around your story, brand, and audience.",
-    "primaryCta": "Explore Presentations",
+    "description": "Ready-made PowerPoint decks for graduation theses, research, and internship reports — or request a custom presentation built around your topic.",
+    "primaryCta": "Browse Presentations",
     "secondaryCta": "Request Custom Design",
     "scroll": "Scroll",
     "discover": "Discover"
   },
   "features": {
     "label": "What You Get",
-    "title": "Presentation Design",
-    "subtitle": "Built for Real Use",
+    "title": "Presentations",
+    "subtitle": "Built for University Work",
     "items": {
       "professional": {
-        "title": "Professional Design",
-        "description": "Polished layouts, clear hierarchy, and consistent typography for a presentation that looks considered."
+        "title": "Clear Academic Design",
+        "description": "Structured layouts and readable typography that keep your argument, sources, and results in focus."
       },
       "editable": {
         "title": "Editable PowerPoint Files",
-        "description": "Presentations are designed to be opened and edited in PowerPoint so you can adapt the content to your needs."
+        "description": "Every deck opens in PowerPoint so you can add your name, university, supervisor, and content."
       },
       "ready": {
-        "title": "Ready-to-Use Presentations",
-        "description": "Choose a finished deck and adapt it to your next meeting, pitch, or lesson without starting from scratch."
+        "title": "Ready-Made Decks",
+        "description": "Choose a finished presentation for your thesis defense, research seminar, or internship report and adapt it to your topic."
       },
       "custom": {
         "title": "Custom Presentation Design",
-        "description": "Need something specific? We design presentations around your content, audience, and goals."
+        "description": "Need a deck built around your exact topic? We design presentations for university students."
       }
     }
   },
   "work": {
     "label": "Presentation Collection",
     "title": "Ready-Made",
-    "subtitle": "PowerPoint Decks",
+    "subtitle": "University Decks",
     "requestCatalog": "Ask About a Presentation",
     "viewPresentation": "View Presentation",
     "demo": "Demo",
@@ -76,78 +76,82 @@
     "slides": "{count} slides",
     "slidesLabel": "Slides",
     "categoryLabel": "Category",
-    "priceLabel": "Demo price",
+    "priceLabel": "Price",
     "demo": "Demo",
     "request": "Request this presentation",
+    "soldAsIs": "This is a ready-made deck sold as is. You receive the .pptx file and can edit it yourself; designer customization is not included.",
     "demoNote": "This is a demo product. Purchase and download are not available yet.",
     "previewTitle": "Preview slides",
-    "slideAlt": "Slide {number}"
+    "slideAlt": "Slide {number}",
+    "hasAnimation": "Animated slides",
+    "has3D": "3D elements",
+    "editable": "Editable .pptx"
   },
   "process": {
-    "label": "How We Work",
-    "title": "Custom Design",
-    "subtitle": "Process",
+    "label": "Custom Design",
+    "title": "How It Works",
+    "subtitle": "For Your Presentation",
     "steps": {
       "discovery": {
-        "title": "Discovery",
-        "description": "We start with your content, audience, and goals to understand what the presentation needs to achieve."
+        "title": "Tell Us Your Topic",
+        "description": "Share your topic, university requirements, supervisor notes, and deadline so we understand what the presentation needs."
       },
       "strategy": {
-        "title": "Strategy",
-        "description": "We shape the narrative and slide structure so your message is clear before any visual work begins."
+        "title": "Structure",
+        "description": "We outline the narrative: introduction, research question, methodology, results, and conclusion."
       },
       "design": {
         "title": "Design",
-        "description": "We design the slides in the MONO visual language, with typography, layout, and imagery tailored to your topic."
+        "description": "We design the slides in the MONO visual language, with typography and layouts that fit your field."
       },
       "delivery": {
         "title": "Delivery",
-        "description": "You receive the finished, editable PowerPoint files, ready for your team to use and update."
+        "description": "You receive the finished, editable PowerPoint file, ready to present and update."
       }
     }
   },
   "testimonials": {
     "label": "Custom Work",
     "title": "Need a Deck",
-    "subtitle": "Built Around You",
+    "subtitle": "Built Around Your Topic",
     "cta": {
-      "title": "Custom presentations, designed around your story.",
-      "description": "Pitches, business reviews, and classrooms all need a clear narrative. Tell us what you are presenting and we will design a deck that fits.",
+      "title": "A custom presentation built around your research.",
+      "description": "Thesis defenses, research seminars, and internship reports each need a clear structure. Tell us what you are presenting and we will design a deck that fits.",
       "button": "Request Custom Design"
     }
   },
   "pricing": {
     "label": "Custom Services",
     "title": "Presentation Design",
-    "subtitle": "Tailored to Your Needs",
+    "subtitle": "For University Students",
     "plans": {
-      "business": {
-        "name": "Business Presentations",
-        "description": "Clear, professional decks for meetings, reports, and internal updates.",
+      "graduation": {
+        "name": "Graduation Theses",
+        "description": "Defense decks for thesis presentations, structured around your research question, methodology, and results.",
         "features": [
-          "Audience-focused structure",
-          "Consistent slide layouts",
-          "Editable PowerPoint files"
+          "Defense-ready structure",
+          "Clear results and discussion slides",
+          "Editable PowerPoint file"
         ],
         "cta": "Request a Quote"
       },
-      "pitch": {
-        "name": "Pitch Decks",
-        "description": "Persuasive presentations for investors, partners, and new business conversations.",
+      "research": {
+        "name": "Research & Coursework",
+        "description": "Presentations for research projects, seminars, and directed work that need a clear academic argument.",
         "features": [
-          "Narrative and slide flow",
-          "Data and visual storytelling",
-          "Editable PowerPoint files"
+          "Research-focused outline",
+          "Readable charts and tables",
+          "Editable PowerPoint file"
         ],
         "cta": "Request a Quote"
       },
-      "educational": {
-        "name": "Educational Presentations",
-        "description": "Engaging decks for classrooms, workshops, and training sessions.",
+      "internship": {
+        "name": "Internship Reports",
+        "description": "Professional decks for presenting your internship tasks, observations, and results.",
         "features": [
-          "Lesson-friendly structure",
-          "Clear visual hierarchy",
-          "Editable PowerPoint files"
+          "Report-ready structure",
+          "Clear timeline and outcomes",
+          "Editable PowerPoint file"
         ],
         "cta": "Request a Quote"
       }
@@ -163,7 +167,7 @@
         "email": { "label": "Email", "placeholder": "your.email@example.com" },
         "message": {
           "label": "Message",
-          "placeholder": "Tell us whether you need a ready-made deck, a custom design, or have a general question..."
+          "placeholder": "Tell us whether you need a ready-made deck, a custom presentation, or have a question about your thesis, research, or internship report..."
         }
       },
       "submit": "Send Message",
@@ -186,11 +190,11 @@
       },
       "custom": {
         "label": "Custom Design Requests",
-        "description": "Tell us about your topic, audience, and deadline so we can scope a custom deck."
+        "description": "Tell us your topic, university requirements, and deadline so we can scope a custom deck."
       },
       "ready": {
         "label": "Ready-Made Questions",
-        "description": "Ask about a specific presentation, its slides, or whether it fits your needs."
+        "description": "Ask about a specific presentation, its slides, or whether it fits your thesis, research, or internship report."
       }
     }
   },

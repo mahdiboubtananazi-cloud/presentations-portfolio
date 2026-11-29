@@ -93,3 +93,19 @@ html {
 :lang(ar) * {
     letter-spacing: 0 !important;
 }
+
+/* Arabic ascenders and descenders need more leading than the Latin line box.
+   The extra bottom padding keeps the final headline line clear of the copy. */
+:lang(ar) .hero-headline > div {
+    line-height: 1.5;
+}
+
+:lang(ar) .hero-headline {
+    padding-bottom: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+    :lang(ar) .hero-headline {
+        padding-bottom: 3rem;
+    }
+}

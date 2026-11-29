@@ -49,9 +49,9 @@ export function Hero() {
 
           <HeroShape ref={shapeRef} />
         </div>
-
-        <HeroScrollIndicator />
       </div>
+
+      <HeroScrollIndicator />
     </section>
   );
 }

@@ -8,7 +8,7 @@ export function HeroHeadline() {
   const t = useTranslations("hero.headline");
 
   return (
-    <h1>
+    <h1 className="hero-headline">
       {heroHeadlines.map((headline, index) => (
         <TextGenerateEffect
           key={headline.key}

@@ -31,15 +31,15 @@ export function PresentationCard({
       href={href}
       className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-4 focus-visible:ring-offset-black"
     >
-      <div className="relative aspect-[4/3] overflow-hidden border-2 border-white/20 mb-4 group-hover:border-white/50 transition-all duration-300">
+      <div className="relative aspect-[16/9] overflow-hidden border-2 border-white/20 mb-4 group-hover:border-white/50 transition-all duration-300">
         <Image
           src={image}
           alt={title}
           fill
           sizes="(min-width: 768px) 50vw, 100vw"
-          className="object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105"
+          className="object-cover transition-all duration-500 transform scale-100 [@media(hover:hover)]:grayscale [@media(hover:hover)]:group-hover:grayscale-0 [@media(hover:hover)]:group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        <div className="absolute inset-0 bg-black/25 [@media(hover:hover)]:bg-black/40 [@media(hover:hover)]:group-hover:bg-black/20 transition-colors"></div>
 
         {/* Slide count */}
         <div className="absolute top-4 start-4">
@@ -54,7 +54,7 @@ export function PresentationCard({
         )}
 
         {/* Overlay content */}
-        <div className="absolute bottom-0 inset-x-0 p-4 bg-black/60 backdrop-blur-sm translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+        <div className="absolute bottom-0 inset-x-0 p-4 bg-black/55 backdrop-blur-sm translate-y-full [@media(hover:hover)]:group-hover:translate-y-0 transition-transform duration-300">
           <div className="text-xs uppercase tracking-widest text-white/80 mb-1">
             {t("viewPresentation")}
           </div>

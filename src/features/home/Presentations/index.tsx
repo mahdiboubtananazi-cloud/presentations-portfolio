@@ -6,6 +6,7 @@ import { SectionHeader, ButtonLink } from "@/components/ui";
 import {
   presentations,
   localized,
+  localizedCategory,
   formatPrice,
 } from "@/content/presentations";
 import { PresentationCard } from "./components";
@@ -38,8 +39,8 @@ export function Presentations() {
             <PresentationCard
               key={presentation.id}
               title={localized(presentation.title, locale)}
-              category={localized(presentation.category, locale)}
-              price={formatPrice(presentation.price)}
+              category={localizedCategory(presentation.category, locale)}
+              price={formatPrice(presentation.price, locale)}
               slideCount={presentation.slideCount}
               image={presentation.coverImage}
               isDemo={presentation.isDemo}

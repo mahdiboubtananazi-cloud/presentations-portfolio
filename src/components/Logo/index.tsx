@@ -12,7 +12,11 @@ export function Logo({ className }: LogoProps) {
   const t = useTranslations("common");
 
   return (
-    <Link href="/" className={cn("text-2xl font-bold tracking-tighter", className)}>
+    <Link
+      href="/"
+      dir="ltr"
+      className={cn("text-2xl font-bold tracking-tighter", className)}
+    >
       {t("brand")}
       <span className="text-neutral-400">.</span>
     </Link>

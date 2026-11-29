@@ -10,6 +10,7 @@ import {
   presentations,
   getPresentationBySlug,
   localized,
+  localizedCategory,
   formatPrice,
 } from "@/content/presentations";
 import { routing, openGraphLocales } from "@/i18n";
@@ -87,7 +88,7 @@ export default async function PresentationPage({
   const t = await getTranslations({ locale, namespace: "presentationDetail" });
 
   const title = localized(presentation.title, locale);
-  const category = localized(presentation.category, locale);
+  const category = localizedCategory(presentation.category, locale);
   const description = localized(presentation.description, locale);
   const total = String(presentation.previewImages.length).padStart(2, "0");
 
@@ -111,7 +112,7 @@ export default async function PresentationPage({
 
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           {/* Cover */}
-          <div className="relative aspect-[4/3] overflow-hidden border-2 border-white/20">
+          <div className="relative aspect-[16/9] overflow-hidden border-2 border-white/20">
             <Image
               src={presentation.coverImage}
               alt={title}
@@ -144,6 +145,28 @@ export default async function PresentationPage({
               {description}
             </p>
 
+            {(presentation.hasAnimation ||
+              presentation.has3D ||
+              presentation.editable) && (
+              <ul className="mt-6 flex flex-wrap gap-2">
+                {presentation.hasAnimation && (
+                  <li>
+                    <Badge variant="outline">{t("hasAnimation")}</Badge>
+                  </li>
+                )}
+                {presentation.has3D && (
+                  <li>
+                    <Badge variant="outline">{t("has3D")}</Badge>
+                  </li>
+                )}
+                {presentation.editable && (
+                  <li>
+                    <Badge variant="outline">{t("editable")}</Badge>
+                  </li>
+                )}
+              </ul>
+            )}
+
             <dl className="mt-10 grid grid-cols-3 gap-4 border-y border-white/10 py-6">
               <div>
                 <dt className="text-[10px] uppercase tracking-widest text-white/50">
@@ -166,7 +189,7 @@ export default async function PresentationPage({
                   {t("priceLabel")}
                 </dt>
                 <dd className="mt-1 text-xl font-bold tracking-tighter text-white">
-                  {formatPrice(presentation.price)}
+                  {formatPrice(presentation.price, locale)}
                 </dd>
               </div>
             </dl>
@@ -178,7 +201,8 @@ export default async function PresentationPage({
               </ButtonLink>
             </div>
 
-            <p className="mt-4 text-sm text-neutral-500">{t("demoNote")}</p>
+            <p className="mt-4 text-sm text-neutral-500">{t("soldAsIs")}</p>
+            <p className="mt-2 text-sm text-neutral-500">{t("demoNote")}</p>
           </div>
         </div>
 
