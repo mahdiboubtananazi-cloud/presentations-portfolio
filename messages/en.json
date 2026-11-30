@@ -159,28 +159,92 @@
   },
   "contact": {
     "label": "Contact",
-    "title": "Let's Talk",
-    "subtitle": "About Your Presentation",
+    "title": "Request a Presentation",
+    "subtitle": "Tell Us What You Need",
     "form": {
-      "fields": {
-        "name": { "label": "Name", "placeholder": "Your name" },
-        "email": { "label": "Email", "placeholder": "your.email@example.com" },
-        "message": {
-          "label": "Message",
-          "placeholder": "Tell us whether you need a ready-made deck, a custom presentation, or have a question about your thesis, research, or internship report..."
+      "workType": {
+        "label": "Work type",
+        "placeholder": "Select a work type"
+      },
+      "fieldOfStudy": {
+        "label": "Field of study",
+        "placeholder": "e.g. Computer Science"
+      },
+      "slides": {
+        "label": "Expected slides",
+        "placeholder": "e.g. 20"
+      },
+      "deadline": {
+        "label": "Deadline"
+      },
+      "contentReady": {
+        "label": "Content ready?",
+        "placeholder": "Select an option"
+      },
+      "description": {
+        "label": "Short description (optional)",
+        "placeholder": "Tell us about your topic or what the presentation should cover."
+      },
+      "budget": {
+        "label": "Budget in DZD (optional)",
+        "placeholder": "e.g. 5000"
+      },
+      "options": {
+        "workType": {
+          "graduation": "Graduation thesis",
+          "research": "Research or coursework",
+          "internship": "Internship report",
+          "other": "Other university work"
+        },
+        "contentReady": {
+          "yes": "Yes, ready",
+          "partly": "Partly",
+          "no": "Not yet"
         }
       },
-      "submit": "Send Message",
-      "sending": "Sending...",
-      "success": "Thank you for reaching out.",
-      "error": "Something went wrong. Please try again.",
-      "note": "This form is not connected to a delivery service yet; messages are not stored.",
+      "submit": "Build message",
+      "note": "This form does not send anything. It builds a message that you copy and send in chat, where you can also attach your files.",
       "validation": {
-        "nameRequired": "Please enter your name.",
-        "emailRequired": "Please enter your email address.",
-        "emailInvalid": "Please enter a valid email address.",
-        "messageRequired": "Please write a message."
+        "workTypeRequired": "Please choose a work type.",
+        "fieldOfStudyRequired": "Please enter your field of study.",
+        "slidesRequired": "Please enter the expected number of slides.",
+        "slidesInvalid": "Enter a whole number greater than zero.",
+        "deadlineRequired": "Please choose a deadline.",
+        "deadlineInvalid": "Please choose a valid date.",
+        "contentReadyRequired": "Please say whether your content is ready.",
+        "budgetInvalid": "Enter a whole number greater than zero, or leave it empty."
+      },
+      "result": {
+        "label": "Your request message",
+        "copy": "Copy message",
+        "copied": "Message copied.",
+        "manual": "Copying is not available in this browser. The message is selected: copy it manually.",
+        "instructions": "Send this message in chat and attach any files there. Nothing was sent automatically.",
+        "edit": "Edit request"
+      },
+      "deck": {
+        "label": "Selected presentation",
+        "priceLabel": "Price",
+        "note": "This is a ready-made deck sold as is. Build the message, copy it, and send it in chat.",
+        "submit": "Build message"
       }
+    },
+    "message": {
+      "title": "Presentation request",
+      "workType": "Work type",
+      "fieldOfStudy": "Field of study",
+      "slides": "Expected slides",
+      "deadline": "Deadline",
+      "contentReady": "Content ready",
+      "description": "Short description",
+      "budget": "Budget (DZD)",
+      "deckTitle": "Presentation",
+      "deckPrice": "Price",
+      "deckRequest": "I would like to request this ready-made presentation.",
+      "closing": "I will send this message in chat and attach my files there."
+    },
+    "channels": {
+      "title": "Contact channels"
     },
     "info": {
       "title": "What Can We Help With?",

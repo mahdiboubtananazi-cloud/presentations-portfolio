@@ -1,1 +1,0 @@
-export { useSendContactMessage } from "./useSendContactMessage";

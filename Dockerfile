@@ -7,8 +7,7 @@
 # The NEXT_PUBLIC_* values are compiled into the JavaScript the browser loads,
 # so they are build arguments, and changing one is a rebuild:
 #   docker build -t agency-portfolio \
-#     --build-arg NEXT_PUBLIC_SITE_URL=https://www.your-domain.com \
-#     --build-arg NEXT_PUBLIC_API_BASE_URL=https://api.your-domain.com .
+#     --build-arg NEXT_PUBLIC_SITE_URL=https://www.your-domain.com .
 
 FROM node:24-alpine AS base
 WORKDIR /app
@@ -27,10 +26,7 @@ FROM base AS build
 # Nothing secret may be passed this way: it ends up in the shipped JavaScript.
 # The public address of the site, used for the canonical link and social cards.
 ARG NEXT_PUBLIC_SITE_URL=http://localhost:3030
-# The API that receives the contact form; empty accepts the message locally.
-ARG NEXT_PUBLIC_API_BASE_URL=
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL \
-    NEXT_PUBLIC_API_BASE_URL=$NEXT_PUBLIC_API_BASE_URL \
     BUILD_STANDALONE=true \
     NODE_ENV=production
 COPY --from=deps /app/node_modules ./node_modules

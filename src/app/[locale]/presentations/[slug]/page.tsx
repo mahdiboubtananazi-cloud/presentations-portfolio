@@ -195,7 +195,14 @@ export default async function PresentationPage({
             </dl>
 
             <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-              <ButtonLink href="/#contact" className="group w-full sm:w-auto">
+              <ButtonLink
+                href={{
+                  pathname: "/",
+                  query: { deck: presentation.slug },
+                  hash: "contact",
+                }}
+                className="group w-full sm:w-auto"
+              >
                 {t("request")}
                 <ArrowRight className="ms-2 h-4 w-4 rtl:-scale-x-100 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform duration-300" />
               </ButtonLink>

@@ -1,8 +1,26 @@
 "use client";
 
+import { Suspense } from "react";
 import { useTranslations } from "next-intl";
 import { SectionHeader } from "@/components/ui";
-import { ContactForm, ContactInfo } from "./components";
+import { ContactInfo, RequestForm } from "./components";
+
+function RequestFormFallback() {
+  return (
+    <div className="space-y-5" aria-hidden="true">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {[0, 1, 2, 3].map((row) => (
+          <div
+            key={row}
+            className="h-[68px] border-2 border-white/10 bg-white/5"
+          />
+        ))}
+      </div>
+      <div className="h-28 border-2 border-white/10 bg-white/5" />
+      <div className="h-12 bg-white/10" />
+    </div>
+  );
+}
 
 export function Contact() {
   const t = useTranslations("contact");
@@ -17,7 +35,11 @@ export function Contact() {
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-          <ContactForm />
+          {/* `useSearchParams` (for `?deck=`) needs a Suspense boundary so the
+              page stays statically generated. */}
+          <Suspense fallback={<RequestFormFallback />}>
+            <RequestForm />
+          </Suspense>
           <ContactInfo />
         </div>
       </div>

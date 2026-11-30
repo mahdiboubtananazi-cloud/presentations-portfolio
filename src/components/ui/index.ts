@@ -4,6 +4,7 @@ export { SectionHeader } from "./section-header";
 export { Badge } from "./badge";
 export { Card } from "./card";
 export { Input } from "./input";
+export { Select } from "./select";
 export { Textarea } from "./textarea";
 export { FieldLabel } from "./field-label";
 export { FieldError } from "./field-error";

@@ -88,23 +88,21 @@ Notes:
 
 ## Environment
 
-The site runs with no configuration. Both variables are optional. To set them without Docker, copy `.env.example` to `.env.local` and edit it:
+The site runs with no configuration. The only variable is optional. To set it without Docker, copy `.env.example` to `.env.local` and edit it:
 
 ```sh
 cp .env.example .env.local
 ```
 
-| Variable                   | Default                 | Purpose |
-| -------------------------- | ----------------------- | ------- |
-| `NEXT_PUBLIC_SITE_URL`     | `http://localhost:3030` | The public address of your site, without a trailing slash. It sets the canonical link, the language links and the social preview cards. |
-| `NEXT_PUBLIC_API_BASE_URL` | empty                   | Base URL of the API that receives the contact form (`POST /contact` with `{ name, email, message }`). Leave it empty to run without a back-end: the form then reports that the message could not be sent. It never shows a success that did not happen. |
+| Variable               | Default                 | Purpose |
+| ---------------------- | ----------------------- | ------- |
+| `NEXT_PUBLIC_SITE_URL` | `http://localhost:3030` | The public address of your site, without a trailing slash. It sets the canonical link, the language links and the social preview cards. |
 
-These values are built into the site, so change them, then build again. With Docker, pass them to the build:
+This value is built into the site, so change it, then build again. With Docker, pass it to the build:
 
 ```sh
 docker build -t agency-portfolio \
-  --build-arg NEXT_PUBLIC_SITE_URL=https://www.your-domain.com \
-  --build-arg NEXT_PUBLIC_API_BASE_URL=https://api.your-domain.com .
+  --build-arg NEXT_PUBLIC_SITE_URL=https://www.your-domain.com .
 ```
 
 ---
@@ -117,7 +115,7 @@ docker build -t agency-portfolio \
 | Images               | `public/`. The project images are `public/works/1.webp` to `4.webp`, listed in `src/features/home/Work/constants/projectItems.ts`. The social preview image is `public/image.png`, and the icons are `public/favicon.*` and `public/apple-touch-icon.png`. |
 | Colours              | The CSS variables at the top of `src/styles/globals.css`, used by `tailwind.config.ts`. Many sections also use Tailwind's black and white classes directly. |
 | Fonts                | `src/app/[locale]/layout.tsx` loads Inter (English) and Noto Sans Arabic (Arabic) with `next/font/google`. The body uses the locale's font. Inter is also exposed as the CSS variable `--font-inter`, which the headings use in `src/styles/globals.css` (`h1` to `h6`). To change a font, import another one from `next/font/google` in the layout and keep the `variable` name. |
-| Links                | Section links in `src/layouts/constants/sectionLinks.ts`; social and legal links in `src/layouts/Footer/constants/` and `src/features/home/Contact/constants/`. |
+| Links                | Section links in `src/layouts/constants/sectionLinks.ts`; contact channels in `src/content/contact-channels.ts` (empty until a real channel is confirmed). |
 | Sections             | `src/app/[locale]/page.tsx` lists the sections in order. Each one lives in `src/features/home/<Section>/`. |
 
 ---
@@ -139,29 +137,27 @@ messages/                   # en.json, ar.json
 src/
 ├── app/[locale]/           # layout.tsx (html, providers, metadata) and page.tsx (home composition)
 ├── components/             # Shared components
-│   ├── ui/                 # Button, Card, Input, Textarea, Badge, SectionHeader, field parts
+│   ├── ui/                 # Button, Card, Input, Select, Textarea, Badge, SectionHeader, field parts
 │   ├── icons/              # Brand SVG icons
 │   ├── Logo/  LocaleSwitcher/  FloatingCursor/  NoiseBackground/  TextGenerateEffect/
+├── content/                # presentations.ts (catalogue) and contact-channels.ts
 ├── features/home/          # One folder per page section
 │   └── <Section>/          # index.tsx + components/ hooks/ constants/ types/ utils/ (as needed)
 ├── i18n/                   # routing, request config, navigation helpers, direction
 ├── layouts/                # Navbar and Footer
 ├── lib/
-│   ├── api/                # The only place with fetch and endpoint URLs
 │   ├── siteUrl.ts          # SITE_URL from NEXT_PUBLIC_SITE_URL
 │   └── utils.ts            # cn() helper
 ├── providers/              # ThemeProvider, QueryProvider
-├── services/               # TanStack Query hooks (services/contact/hooks/mutations)
 ├── styles/                 # globals.css
-├── types/                  # Shared types (ApiResponse, ContactPayload)
 └── middleware.ts           # Locale routing
 ```
 
 Conventions: one component per file with an `index.ts` barrel, one hook per file, one helper per file, constants hold keys, routes, icons and numbers only (text lives in the message files).
 
-### Contact form data flow
+### Presentation request flow
 
-`ContactForm` (React Hook Form + Zod, messages translated) -> `useContactForm` -> `useSendContactMessage` (`src/services/contact`) -> `contactApi.send` (`src/lib/api/contact.ts`).
+`RequestForm` (React Hook Form + Zod, messages translated) -> `useRequestForm` -> `buildRequestMessage`. The site never sends the request: it shows the message in a read-only box, copies it with the Clipboard API when available (otherwise selects it for manual copying), and asks the visitor to send it in chat. `?deck=<slug>` on `/#contact`, set by the detail page's "Request this presentation" button, names that deck and its price and hides the custom-design fields; unknown slugs are ignored.
 
 ---
 
